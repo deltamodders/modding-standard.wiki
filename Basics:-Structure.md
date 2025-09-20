@@ -1,8 +1,8 @@
 # Structure
 The Deltamod standard has its own structure for modpack archives.<br />
-## Archive types
+# Archive types
 The supported archive formats are **``.zip``, ``.7z``, ``.tar.gz`` and ``.lzma``**. However, for broader compatibility with other websites, we suggest you use ZIP.
-## Archive contents
+# Archive contents
 When reading a modpack, Deltamod needs the following files to properly parse the mod.
 * ``_deltamodInfo.json``, a metadata file containing metadata and compatibility info about the mod.
 * ``modding.xml``, an XML file containing patch nodes (instructions on how and what file to patch).
