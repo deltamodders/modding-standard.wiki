@@ -1,7 +1,10 @@
 # Structure
 The Deltamod standard has its own structure for modpack archives.<br />
 # Archive types
-The supported archive formats are **``.zip``, ``.7z``, ``.tar.gz`` and ``.lzma``**. However, for broader compatibility with other websites, we suggest you use ZIP.
+The supported archive formats are **``.zip``, ``.7z``, ``.tar.gz`` and ``.lzma``**. 
+> [!IMPORTANT]
+> For better compatibility across GameBanana, use **ZIP**.
+
 # Archive contents
 When reading a modpack, Deltamod needs the following files to properly parse the mod. They must be added at the *root of the archive*!
 * ``_deltamodInfo.json``, a metadata file containing metadata and compatibility info about the mod.
