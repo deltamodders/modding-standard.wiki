@@ -30,6 +30,9 @@ This file contains:
 - hashes to establish if your mod is compatible with the user's DELTARUNE installation (`neededFiles`);
 - fields that are used by **DELTAHUB** to check for compatibility (`deltaruneTargetVersion`) or for their own UI (`metadata > url` and `metadata > tags`).
 
+> [!IMPORTANT]
+> Even if you do not want DELTAHUB to be compatible with your mod, **please fill in the DELTAHUB-specific fields.**<br /> To disable DELTAHUB 1-click for your mod, add an empty file to the root named `.disable_gb1click_deltahub`.
+
 To generate it, you can just fill the JSON out.
 
 # `packageID` field
@@ -40,4 +43,5 @@ Starting with *Deltamod 1.2* a `packageID` can be added to mods. This is an uniq
 
 If you don't want to specify one of the fields, replace them with `und`.
 
-**The only packageID that is considered invalid by Deltamod is `und.und.und`**. 
+> [!WARNING]
+> You cannot use `und.und.und` as a package ID.
