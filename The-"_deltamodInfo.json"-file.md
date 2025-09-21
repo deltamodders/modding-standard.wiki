@@ -1,1 +1,33 @@
-WIP
+# `_deltamodInfo.json`
+Here is an example of a valid Deltamod info JSON:
+```json
+{
+    "metadata": {
+        "name": "example",
+        "version": "1.0.0",
+        "description": "Lorem ipsum",
+        "author": ["Mod Developer 1", "Mod Developer 2"],
+        "demoMod": true,
+        "packageID": "website.mod.author",
+        "url": "https://example.com",
+        "tags": ["other", "customization"]
+    },
+    "deltaruneTargetVersion": "1.04",
+    "neededFiles": [
+        {
+            "file": "data.win",
+            "checksum": "YOUR CHECKSUM HERE"
+        },
+        {
+            "file": "data2.win",
+            "checksum": "YOUR SECOND FILE CHECKSUM HERE"
+        }
+    ]
+}
+```
+This file contains:
+- metadata that should be shown to the user (`metadata`);
+- hashes to establish if your mod is compatible with the user's DELTARUNE installation (`neededFiles`);
+- fields that are used by **DELTAHUB** to check for compatibility (`deltaruneTargetVersion`) or for their own UI (`metadata > url` and `metadata > tags`).
+
+To generate it, you can just fill the JSON out.
