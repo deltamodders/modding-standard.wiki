@@ -1,4 +1,4 @@
-# `_deltamodInfo.json`
+# The `_deltamodInfo.json` file
 Here is an example of a valid Deltamod info JSON:
 ```json
 {
@@ -31,3 +31,13 @@ This file contains:
 - fields that are used by **DELTAHUB** to check for compatibility (`deltaruneTargetVersion`) or for their own UI (`metadata > url` and `metadata > tags`).
 
 To generate it, you can just fill the JSON out.
+
+# `packageID` field
+Starting with *Deltamod 1.2* a `packageID` can be added to mods. This is an unique identifier, similar to those of Android apps, used to identify the mod. Three blocks are required, and must be separated by a dot (.):
+- block 1 (website);
+- block 2 (author);
+- block 3 (mod)
+
+If you don't want to specify one of the fields, replace them with `und`.
+
+**The only packageID that is considered invalid by Deltamod is `und.und.und`**. 
